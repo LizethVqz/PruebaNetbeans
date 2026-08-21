@@ -19,7 +19,7 @@ public class SistemaHospital {
         sc.nextLine();
         System.out.print("Ingrese motivo de consulta: ");
         String motivo = sc.nextLine();
-
+        //Obejto de paciente general
         Paciente general = new PacienteGnal(motivo,nombreGeneral,edadGeneral);
 
         System.out.print("\nIngrese nombre del paciente de urgencia: ");
